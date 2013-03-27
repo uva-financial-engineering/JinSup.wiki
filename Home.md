@@ -1,1 +1,3 @@
 Welcome to the JinSup wiki!
+
+Poisson Trading Specs here: [Poisson Trading](https://github.com/uva-financial-engineering/JinSup/wiki/Poisson-Trading)
