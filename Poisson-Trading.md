@@ -41,3 +41,8 @@ Market order 14% of the time
 8 tick of last Trade price (5 % of the time)
 9 tick of last Trade price (5 % of the time)
 10 tick of last Trade price (3 % of the time)
+-------------------------------------------------
+
+Assumptions:
+- Order cancellations are done randomly.
+- Market orders are made for only 1 stock.
