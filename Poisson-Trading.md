@@ -46,3 +46,4 @@ Assumptions:
 -------------------------------------------------
 - Order cancellations are done randomly.
 - Market orders are made for only 1 stock.
+- Small traders only submit buy orders.
