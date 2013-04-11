@@ -42,6 +42,87 @@ Market order 14% of the time
 9 tick of last Trade price (5 % of the time)
 10 tick of last Trade price (3 % of the time)
 
+
+Market Maker 
+Price
+Market Order 30%
+1 tick off last trade 18%
+2 tick off last trade 12%
+3 tick off last trade 7%
+4 tick off last trade 6%
+5 tick off last trade 5%
+6 tick off last trade 4%
+7 tick off last trade 4%
+8 tick off last trade 4%
+9 tick off last trade 3%
+10 tick off last trade 7%
+
+Probability buy v. sell
+
+Best Buy Order /(Best Buy Order + Best Sell Order)
+If above equation equal
+1 -10% -P(buy) = 10%
+11-20%-P(buy) = 20%
+21-30%-P(buy) = 30%
+31-40%-P(buy) = 40%
+41-50%-P(buy) = 50%
+51-60%-P(buy) = 60%
+61-70%-P(buy) = 70%
+71-80%-P(buy) = 80%
+81-90%  -P(buy) = 90%
+
+If  Shares own 10 cancel all buys and P(buy) =  0% 
+If shares own -10 cancel all sell and P(buy) =  100%
+
+HFT 
+Price
+Market Order 2%
+1 tick off last trade 15%
+2 tick off last trade 20%
+3 tick off last trade 15%
+4 tick off last trade 15%
+5 tick off last trade 15%
+6 tick off last trade 13%
+7 tick off last trade 5%
+
+Probability buy v. sell
+
+Best Buy Order /(Best Buy Order + Best Sell Order)
+If above equation equal
+1 -10% -P(buy) = 10%
+11-20%-P(buy) = 20%
+21-30%-P(buy) = 30%
+31-40%-P(buy) = 40%
+41-50%-P(buy) = 50%
+51-60%-P(buy) = 60%
+61-70%-P(buy) = 70%
+71-80%-P(buy) = 80%
+81-90%  -P(buy) = 90%
+
+If  Shares own 20 cancel all buys and P(buy) =  0% 
+If shares own -20 cancel all sell and P(buy) =  100%
+
+
+
+Opportunistic
+Price
+Market Order 35%
+1 tick off last trade 20%
+2 tick off last trade 5%
+3 tick off last trade 5%
+4 tick off last trade 5%
+5 tick off last trade 5%
+6 tick off last trade 5%
+7 tick off last trade 5%
+8 tick off last trade 5%
+9 tick off last trade 6%
+10 tick off last trade 4%
+
+P(buy0) = 50%
+P(buy2) = P(buy1) + UniformRandomDist [20- P(buy1), P(buy1)-80]
+
+
+
 Assumptions:
 -------------------------------------------------
 - Order cancellations are done randomly.
