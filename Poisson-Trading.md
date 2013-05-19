@@ -129,3 +129,13 @@ Assumptions:
 - Market orders are made for only 1 stock.
 - Small traders only submit buy orders.
 - If there are no appropriate orders to fill a market order, it gets canceled (need to check this).
+
+Agent Distribution:
+-------------------------------------------------
+Fundamental Buyer: 84
+Fundamental Seller: 84
+Market Maker: 19
+Opportunistic: 385
+Small Trader: 421
+HFT: 6
+Total - 999
