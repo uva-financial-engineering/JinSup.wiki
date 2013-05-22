@@ -118,8 +118,12 @@ Market Order 35%
 9 tick off last trade 6%
 10 tick off last trade 4%
 
-P(buy0) = 50%
-P(buy2) = P(buy1) + UniformRandomDist [20- P(buy1), P(buy1)-80]
+~~P(buy0) = 50%
+P(buy2) = P(buy1) + UniformRandomDist [20- P(buy1), P(buy1)-80]~~
+
+P(buy2) = P(buy1) + UniformRandomDist [-20, 20]
+P(buy2) can be no lower than 20
+P(buy2) can be no higher than 80
 
 
 
