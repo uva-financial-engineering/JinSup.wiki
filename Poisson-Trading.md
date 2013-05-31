@@ -129,9 +129,9 @@ P(buy2) can be no higher than 80
 
 Assumptions:
 -------------------------------------------------
-- Order cancellations are done randomly.
+- Order cancellations are done randomly. --This is OK.
 - Market orders are made for only 1 stock.
-- Small traders only submit buy orders.
+- ~~Small traders only submit buy orders.~~
 - If there are no appropriate orders to fill a market order, it gets canceled (need to check this).
 
 Agent Distribution:
@@ -143,3 +143,7 @@ Opportunistic: 385
 Small Trader: 421
 HFT: 6
 Total - 999
+
+Other:
+-------------------------------------------------
+2013-5-30: The first cancellation time for agents should be startupTime + cancellationRate.
