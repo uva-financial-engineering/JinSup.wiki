@@ -80,7 +80,7 @@ If shares own -10 cancel all sell and P(buy) =  100%
 
 ***
 
-HFT 
+**HFT**
 Price
 Market Order 2%
 - 1 tick off last trade 15%
@@ -112,7 +112,7 @@ If shares own -20 cancel all sell and P(buy) =  100%
 ***
 
 
-Opportunistic
+**Opportunistic**
 Price
 Market Order 35%
 - 1 tick off last trade 20%
