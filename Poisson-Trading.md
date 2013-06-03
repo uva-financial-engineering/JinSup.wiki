@@ -147,3 +147,4 @@ Total - 999
 Other:
 -------------------------------------------------
 2013-5-30: The first cancellation time for agents should be startupTime + cancellationRate.
+2013-6-2: Double order creation frequency for all agents except for HFT in order to stop depletion.
