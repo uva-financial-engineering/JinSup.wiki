@@ -150,7 +150,7 @@ Agent Distribution:
 - Opportunistic: 385
 - Small Trader: 421
 - HFT: 6
-Total - 999
+- Total - 999
 
 Other:
 -------------------------------------------------
