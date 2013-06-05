@@ -147,10 +147,10 @@ Agent Distribution:
 - Fundamental Buyer: 84
 - Fundamental Seller: 84
 - Market Maker: 19
-- Opportunistic: 385
+- Opportunistic: ~~385~~ 96
 - Small Trader: 421
 - HFT: 6
-- Total - 999
+- Total - ~~999~~ **710**
 
 Other:
 -------------------------------------------------
