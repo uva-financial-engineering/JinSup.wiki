@@ -40,7 +40,7 @@ In addition to calculating the probability of making issuing an order at a certa
 - 6=p(5%)
 - 7=p(5%)
 
-## Position Limit
+## Position Limit (~Hysteresis)
 Once the limit is broken cancel corresponding sides orders and keep trading till until the shares of inventory are less than half the limit. For example, if the limit is -10 to 10 and the agent gains -11, cancel all sell orders. The agent is only allowed to place buy orders. Continue this until the agent has -5 or more shares.
 
 **Market Maker**
