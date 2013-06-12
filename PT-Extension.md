@@ -20,7 +20,7 @@ In addition to calculating the probability of making issuing an order at a certa
 
 **HFT**
 - 1=P(57%)
-- 2=P(9%)
+- 2= ~~P(9%)~~ P(19%)
 - 3=P(4%)
 - 4=P(5%)
 - 5=P(5%)
@@ -64,4 +64,4 @@ Qbuy = Quantity of buy orders at highest buy price (Best bid)
 Qsell = Quantity of sell orders at lowest sell price (Best ask)
 
 ## Assumptions
-- Will perform integer division to calculate half of position limit, e.g. 5/2 = 2.
+- Will perform integer division to calculate half of position limit, e.g. 5/2 = 2. -- This is OK.
