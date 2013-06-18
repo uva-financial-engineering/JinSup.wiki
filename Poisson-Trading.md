@@ -137,7 +137,7 @@ P(buy2) can be no higher than 80
 
 Assumptions:
 -------------------------------------------------
-- Order cancellations are done randomly. --This is OK.
+- ~~Order cancellations are done randomly. --This is OK.~~ Oldest orders will be cancelled first.
 - Market orders are made for only 1 stock.
 - ~~Small traders only submit buy orders.~~
 - If there are no appropriate orders to fill a market order, it gets canceled (need to check this).
