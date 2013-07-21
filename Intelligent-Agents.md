@@ -1,0 +1,13 @@
+##  Specifications
+
+- Trades every millisecond.
+- Maintains an order book such that there is always one buy order and one sell order at each tick level from the best bid/ask price. 
+- The order book tick "width" is 20.
+- Each order is for one stock.
+- Makes decisions by looking at past data. The length of delay is specified by the user and the same for every agent. 
+- Agent actions are determined by a threshold value related to the difference in total quantity at the best bid/ask.
+
+## The Threshold (incomplete)
+In the following examples, we will examine the case when there is a buy order surplus at the best bid/ask. The opposite happens when there is a sell order surplus.
+- When the buy order surplus surpasses the threshold, the agent cancels an order at the best ask (sell order).
+- If the best-ask gets depleted, the agent creates a new sell order at 10 ticks from the new buy price. 
