@@ -12,3 +12,4 @@ In the following examples, we will examine the case when there is a buy order su
 - When the buy order surplus surpasses the threshold, the agent cancels an order at the best ask (sell order).
 - If the best-ask gets depleted, the agent creates a new sell order at 10 ticks from the new buy price. The agent does not place a new order at the new best-buy price if there is a sell order surplus. Only after the surplus falls below the threshold does the agent place one.
 - If the best-bid gets depleted, the agent creates a new buy order at 10 ticks from the new buy price. Again, the agent does not place a new order at the new best-sell price if there is still a buy order surplus. 
+- If no depletion occurs and the surplus returns to normal, the agent places the order it cancelled before.
