@@ -8,7 +8,7 @@ Note that the first probability specified for `PoissonTickProbabilities` is the 
 
 # XML Format
 
-```
+```xml
 <?xml version="1.0"?>
 <JinSupRunConfigs buyPrice="160000" startTime="10000" tradeTime="20000" testing="False">
     <AgentCounts>
@@ -77,7 +77,7 @@ Note that the first probability specified for `PoissonTickProbabilities` is the 
 ```
 
 # JSON Format
-```
+```json
 {
   "JinSupRunConfigs": {
     "buyPrice": 160000,
