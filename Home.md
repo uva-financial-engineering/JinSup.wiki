@@ -6,3 +6,5 @@ Poisson Trading Specs here: [Poisson Trading](https://github.com/uva-financial-e
 Intelligent Agent Specs here: [Intelligent Agents](https://github.com/uva-financial-engineering/JinSup/wiki/Intelligent-Agents)
 
 See the formatting for configuration files [here](https://github.com/uva-financial-engineering/JinSup/wiki/Configuration-File-Formats).
+
+Explanation of the logging columns [here](https://github.com/uva-financial-engineering/JinSup/wiki/Logging-Columns)
