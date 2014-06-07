@@ -1,6 +1,6 @@
 1. `Time`: time of the transaction in milliseconds. This times goes from 0 up to the length of the simulation.
-2. `Best Bid Price`: The highest priced buy order.
-3. `Best Ask Price`: The lowest priced sell order.
+2. `Best Bid Price`: The highest priced buy order in cents.
+3. `Best Ask Price`: The lowest priced sell order in cents.
 4. `Agent ID`: unique identifier for the agent.
 5. `Agent Type`: the type of agent. The possibilities are: 
  * Fundamental Buyer,
@@ -22,7 +22,7 @@
 7. `Buy/Sell`: 1 for Buy and 2 for Sell.
 8. `Order ID`: unique identifier for the order. One or more transactions may share the same order ID.
 9. `Original Quantity`: the quantity of shares to be bought or sold. 
-10. `Price`: price of share.
+10. `Price`: price of share in Dollars.
 11. `Type`: either limit or market. 
 12. `Leaves Quantity`: how many of the original quantity were left unfulfilled. Hence,
  * `Leaves Quantity` <= `Original Quantity`.
