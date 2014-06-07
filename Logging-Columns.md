@@ -1,6 +1,6 @@
 1. `Time`: time of the transaction in milliseconds. This times goes from 0 up to the length of the simulation.
-2. `Best Bid Price`: The highest priced buy order in cents.
-3. `Best Ask Price`: The lowest priced sell order in cents.
+2. `Best Bid Price`: The highest priced buy order in Dollars.
+3. `Best Ask Price`: The lowest priced sell order in Dollars.
 4. `Agent ID`: unique identifier for the agent.
 5. `Agent Type`: the type of agent. The possibilities are: 
  * Fundamental Buyer,
