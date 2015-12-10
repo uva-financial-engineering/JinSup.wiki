@@ -6,11 +6,15 @@ For both file formats, the units are as follows.
 
 Note that the first probability specified for `PoissonTickProbabilities` is the probability of making a market order. See [Poisson Trading](https://github.com/uva-financial-engineering/JinSup/wiki/Poisson-Trading) for more details.
 
+# Misc
+* `showGui` will show the order book visualization when True.
+* `testing` will disable logging except for intelligent agents.
+
 # XML Format
 
 ```xml
 <?xml version="1.0"?>
-<JinSupRunConfigs buyPrice="160000" startTime="10000" tradeTime="20000" testing="False">
+<JinSupRunConfigs buyPrice="160000" startTime="10000" tradeTime="20000" testing="False" showGui="True">
     <AgentCounts>
       <FundamentalCount>84</FundamentalCount>
       <MarketMakerCount>19</MarketMakerCount>
@@ -84,6 +88,7 @@ Note that the first probability specified for `PoissonTickProbabilities` is the 
     "startTime": 10000,
     "tradeTime": 20000,
     "testing": false,
+    "showGui": true,
     "AgentCounts": {
       "FundamentalCount": 84,
       "MarketMakerCount": 19,
